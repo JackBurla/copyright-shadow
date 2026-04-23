@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copyright Shadow · Music's Most Crowded Chord Progressions</title>
+  <meta name="description"
+    content="We scored 50,000 charting songs against 30 music copyright lawsuits. Turns out, thousands of them were more similar to the plaintiff's original than the song that got sued." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ── Navigation ─────────────────────────────────────────────────────────── -->
+<nav class="nav">
+  <div class="nav-brand">copyright-shadow <span>· a Burla demo</span></div>
+  <ul class="nav-links">
+    <li><a href="#board">Verdict Board</a></li>
+    <li><a href="#findings">Findings</a></li>
+    <li><a href="#methodology">Methodology</a></li>
+    <li><a href="https://burla.dev" target="_blank" rel="noopener">Built with Burla →</a></li>
+  </ul>
+  <div class="nav-toggle-wrapper">
+    <span class="toggle-label">Shadow Mode</span>
+    <label class="toggle">
+      <input type="checkbox" id="shadow-toggle" />
+      <div class="toggle-track"></div>
+      <div class="toggle-thumb"></div>
+    </label>
+  </div>
+</nav>
+
+<!-- ── Hero ───────────────────────────────────────────────────────────────── -->
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span class="dot"></span>
+    A Burla demo · 1,000 CPUs · <span id="stat-songs-hero">…</span> songs analyzed
+  </div>
+
+  <h1>
+    Music's most litigated chord progressions.<br />
+    <em>Most of them are everywhere.</em>
+  </h1>
+
+  <p class="hero-sub">
+    We scored the harmonic DNA of every charting song against 30 of history's biggest
+    music copyright lawsuits using 1,000 parallel Burla workers.
+    <span id="hero-headline-num">Thousands</span> of them were more acoustically similar
+    to the plaintiff's original than the song that got sued.
+  </p>
+
+  <div class="hero-actions">
+    <a href="#board" class="btn btn-primary">See the Verdict Board →</a>
+    <a href="#methodology" class="btn btn-secondary">How it works</a>
+  </div>
+
+  <div class="stat-bar">
+    <div class="stat">
+      <span class="stat-value" id="stat-songs">…</span>
+      <span class="stat-label">Songs scored</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-lawsuits">…</span>
+      <span class="stat-label">Lawsuits</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-shadow">…</span>
+      <span class="stat-label">Shadow songs ≥ 0.80</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-workers">1,000</span>
+      <span class="stat-label">Burla workers</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-win-rate">…</span>
+      <span class="stat-label">Plaintiff win rate</span>
+    </div>
+    <div class="stat">
+      <span class="stat-value" id="stat-sim">…</span>
+      <span class="stat-label">Mean pair similarity</span>
+    </div>
+  </div>
+</section>
+
+<hr class="section-divider" />
+
+<!-- ── Verdict Board ─────────────────────────────────────────────────────── -->
+<section class="section" id="board">
+  <div class="section-header">
+    <h2 class="section-title">The Verdict Board</h2>
+  </div>
+
+  <p class="section-blurb">
+    Every lawsuit ranked by <strong>absurdity score</strong> — the percentage of all charting songs
+    that score at least as similar to the plaintiff's original as the accused song did.
+    A score of 60% means 60% of charting music was equally "guilty."
+    Flip <strong>Shadow Mode</strong> to expand every card and see the songs that never got sued.
+  </p>
+
+  <div id="shadow-banner" class="shadow-mode-banner">
+    ⚠ Shadow Mode active — each card now shows songs more acoustically similar to the original than the accused song. They were never sued.
+  </div>
+
+  <div class="board-controls">
+    <button class="filter-btn active" data-verdict="all">All</button>
+    <button class="filter-btn" data-verdict="plaintiff_won">Plaintiff won</button>
+    <button class="filter-btn" data-verdict="defendant_won">Defendant won</button>
+    <button class="filter-btn" data-verdict="settled">Settled</button>
+    <button class="filter-btn" data-verdict="no_suit_filed">No suit filed</button>
+  </div>
+
+  <div id="verdict-board">
+    <div class="loading">Loading verdict board…</div>
+  </div>
+</section>
+
+<hr class="section-divider" />
+
+<!-- ── Findings ──────────────────────────────────────────────────────────── -->
+<section class="section" id="findings">
+  <div class="section-header">
+    <h2 class="section-title">What we found</h2>
+  </div>
+  <p class="section-blurb">
+    Seven patterns in 50,000 songs, 30 lawsuits, and the acoustic space between them.
+  </p>
+  <div class="findings-grid" id="findings-list">
+    <div class="loading">Loading findings…</div>
+  </div>
+</section>
+
+<hr class="section-divider" />
+
+<!-- ── Methodology ────────────────────────────────────────────────────────── -->
+<section class="methodology" id="methodology">
+  <h2>Methodology</h2>
+
+  <div class="method-block">
+    <h3>Data</h3>
+    <p>
+      Two data sources: (1) a corpus of ~50,000 charting songs built from systematic Spotify API
+      searches by year (1958–2024) and genre, deduped by track ID; and (2) 30 documented music
+      copyright lawsuits from public court records, with the specific musical element at issue
+      identified from musicologist testimony and court opinions.
+    </p>
+  </div>
+
+  <div class="method-block">
+    <h3>Pipeline</h3>
+    <ul>
+      <li><strong>Collect.</strong> Fan out ~1,200 Spotify search queries (by year + genre, 10 pages each)
+          to 1,000 Burla workers in parallel via <code>remote_parallel_map</code>. Each worker
+          returns up to 50 track IDs. Deduplicated to ~50k unique tracks.</li>
+      <li><strong>Fingerprint.</strong> For each track ID, one Burla worker calls Spotify's
+          <code>/audio-analysis/{id}</code> endpoint. This returns ~300–500 segments per song,
+          each with a 12-dimensional <em>chroma vector</em> (relative strength of each pitch class
+          C through B) and a 12-dimensional timbre vector.</li>
+      <li><strong>Aggregate.</strong> Each segment's chroma vector is weighted by
+          <code>confidence × duration</code> and summed, then normalised. The result is a
+          12-dimensional "harmonic fingerprint" representing the song's aggregate pitch-class
+          distribution.</li>
+      <li><strong>Compare.</strong> For each corpus song, cosine similarity is computed against
+          each plaintiff song's fingerprint. Composite score: 70% chroma cosine + 15% mode match
+          (major/minor) + 15% tempo proximity. Range: 0.0–1.0.</li>
+      <li><strong>Reduce.</strong> Results are merged per lawsuit; top-200 most similar corpus
+          songs are kept per plaintiff original.</li>
+    </ul>
+  </div>
+
+  <div class="method-block">
+    <h3>Scoring</h3>
+    <p>
+      <strong>Pair similarity</strong> — the composite score between the plaintiff's original
+      and the defendant's accused song. This is what the court was implicitly judging.
+    </p>
+    <p style="margin-top:8px;">
+      <strong>Absurdity score</strong> — what percentage of the full corpus scores
+      at or above 0.80 similarity to the plaintiff's original. High absurdity means the
+      element sued over is acoustically common. Low absurdity means the defendant was
+      genuinely unusual.
+    </p>
+    <p style="margin-top:8px;">
+      <strong>Shadow songs</strong> — corpus tracks scoring ≥ 0.80 similarity to the
+      plaintiff original. These are songs in the same acoustic territory that were never
+      targeted.
+    </p>
+  </div>
+
+  <div class="method-block">
+    <h3>Limitations</h3>
+    <ul>
+      <li>Chroma fingerprinting measures pitch-class distribution, not melodic sequence. Two songs
+          can share a fingerprint by using the same chord progression in a different order.</li>
+      <li>The Spotify <code>/audio-analysis</code> endpoint is deprecated (as of November 2024)
+          but functional. Tracks where it returned an error fall back to <code>/audio-features</code>,
+          which provides key and mode but no per-segment chroma. These are flagged in the data.</li>
+      <li>The corpus skews toward Anglophone pop, rock, hip-hop, and R&B — the same genres
+          over-represented in US copyright litigation.</li>
+      <li>No claim is made about legal infringement. Acoustic similarity ≠ copying.
+          This is music data science, not legal advice.</li>
+    </ul>
+  </div>
+
+  <div class="method-block">
+    <h3>Reproduce</h3>
+    <ul>
+      <li>Clone the repo and <code>pip install -r requirements.txt</code></li>
+      <li>Set <code>SPOTIFY_CLIENT_ID</code> and <code>SPOTIFY_CLIENT_SECRET</code> env vars</li>
+      <li>Run <code>python probe.py</code> to verify API access</li>
+      <li>Run <code>python collect.py</code> to build the song corpus (~5 min on 1,000 Burla workers)</li>
+      <li>Run <code>python scale.py</code> to fingerprint and score everything (~8 min)</li>
+      <li>Run <code>python reduce.py</code> then <code>python analysis.py</code></li>
+      <li>Serve: <code>python -m http.server 8080</code></li>
+    </ul>
+  </div>
+
+  <div class="method-block">
+    <h3>Source</h3>
+    <p>
+      Open source on <a href="https://github.com/Burla-Cloud/copyright-shadow" target="_blank" rel="noopener">GitHub</a>.
+      Lawsuit data sourced from public court records, Wikipedia, and the
+      <em>Journal of the Copyright Society of the U.S.A.</em>.
+      Acoustic data: Spotify Web API. Pipeline: <a href="https://burla.dev" target="_blank" rel="noopener">Burla</a>.
+      UI: plain HTML + CSS + JS, zero frameworks.
+    </p>
+  </div>
+</section>
+
+<!-- ── Footer ─────────────────────────────────────────────────────────────── -->
+<footer class="footer">
+  <div>Copyright Shadow · A Burla demo · Not legal advice.</div>
+  <div>
+    Lawsuit data from public court records.
+    Acoustic data: <a href="https://developer.spotify.com" target="_blank" rel="noopener">Spotify Web API</a>.
+    Pipeline: <a href="https://burla.dev" target="_blank" rel="noopener">Burla</a>.
+    UI: plain HTML + CSS + JS, zero frameworks.
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

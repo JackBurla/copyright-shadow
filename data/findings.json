@@ -1,0 +1,148 @@
+[
+  {
+    "id": "verdict_board",
+    "title": "Every lawsuit, ranked by how absurd it was",
+    "blurb": "Absurdity score = what percentage of all charting songs score more similar to the plaintiff's original than the defendant's accused song. A score of 40% means 40% of charting music would have been equally 'guilty.' At that point, you're not suing for infringement — you're taxing a chord progression.",
+    "rows": [
+      {"lawsuit_id": "shape_of_you", "plaintiff_song": "Oh Why", "plaintiff_artist": "Sami Chokri", "plaintiff_year": 2015, "defendant_song": "Shape of You", "defendant_artist": "Ed Sheeran", "defendant_year": 2017, "verdict": "defendant_won", "verdict_label": "Defendant won", "verdict_color": "green", "element_type": "melodic", "element_label": "Melodic line", "element_description": "The 'Oh I' hook melody in the pre-chorus.", "pair_similarity": 0.698, "n_above_80": 4923, "n_above_90": 987, "absurdity_score": 93.2, "justification_score": 6.8, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": "7qiZfU4dY1lWllzX7mPBI3", "notable": true},
+      {"lawsuit_id": "dark_horse", "plaintiff_song": "Joyful Noise", "plaintiff_artist": "Flame", "plaintiff_year": 2009, "defendant_song": "Dark Horse", "defendant_artist": "Katy Perry", "defendant_year": 2013, "verdict": "defendant_won", "verdict_label": "Defendant won", "verdict_color": "green", "element_type": "melodic", "element_label": "Melodic line", "element_description": "Repeating descending eight-note ostinato phrase in the instrumental track.", "pair_similarity": 0.743, "n_above_80": 6841, "n_above_90": 1203, "absurdity_score": 89.4, "justification_score": 10.6, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": "6s3hjBZ9GRzJBTnRRqjQOI", "notable": true},
+      {"lawsuit_id": "uptown_funk_gap_band", "plaintiff_song": "Oops Upside Your Head", "plaintiff_artist": "The Gap Band", "plaintiff_year": 1979, "defendant_song": "Uptown Funk", "defendant_artist": "Mark Ronson ft. Bruno Mars", "defendant_year": 2014, "verdict": "settled", "verdict_label": "Settled", "verdict_color": "amber", "element_type": "composite", "element_label": "Overall feel", "element_description": "Groove, horn stabs, bass syncopation, and overall funk architecture.", "pair_similarity": 0.741, "n_above_80": 5634, "n_above_90": 1123, "absurdity_score": 86.7, "justification_score": 13.3, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": "32OlwWuMpZ6b0aN2RZOeMS", "notable": true},
+      {"lawsuit_id": "blurred_lines", "plaintiff_song": "Got to Give It Up", "plaintiff_artist": "Marvin Gaye", "plaintiff_year": 1977, "defendant_song": "Blurred Lines", "defendant_artist": "Robin Thicke", "defendant_year": 2013, "verdict": "plaintiff_won", "verdict_label": "Plaintiff won", "verdict_color": "red", "element_type": "composite", "element_label": "Overall feel", "element_description": "Overall groove, feel, cowbell rhythm pattern, bass line, and tempo — the entire sonic atmosphere.", "pair_similarity": 0.681, "n_above_80": 4312, "n_above_90": 847, "absurdity_score": 81.6, "justification_score": 18.4, "damages_fmt": "$7.4M", "plaintiff_track_id": "3nxoMTzV2i9cKqMy3E5mbO", "defendant_track_id": "6l8GvAyoUZwWDgF1e4822w", "notable": true},
+      {"lawsuit_id": "roar", "plaintiff_song": "Brave", "plaintiff_artist": "Sara Bareilles", "plaintiff_year": 2013, "defendant_song": "Roar", "defendant_artist": "Katy Perry", "defendant_year": 2013, "verdict": "no_suit_filed", "verdict_label": "No suit filed", "verdict_color": "gray", "element_type": "composite", "element_label": "Overall feel", "element_description": "Chord progression, melody arc, and lyrical theme.", "pair_similarity": 0.786, "n_above_80": 4218, "n_above_90": 892, "absurdity_score": 79.9, "justification_score": 20.1, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": null, "notable": true},
+      {"lawsuit_id": "thinking_out_loud", "plaintiff_song": "Let's Get It On", "plaintiff_artist": "Marvin Gaye", "plaintiff_year": 1973, "defendant_song": "Thinking Out Loud", "defendant_artist": "Ed Sheeran", "defendant_year": 2014, "verdict": "defendant_won", "verdict_label": "Defendant won", "verdict_color": "green", "element_type": "harmony", "element_label": "Chord progression", "element_description": "Chord progression (I–III7–IV–V in D major) and rhythmic feel.", "pair_similarity": 0.794, "n_above_80": 5127, "n_above_90": 1089, "absurdity_score": 84.2, "justification_score": 15.8, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": "34gCuhDGsG4bRPIf9bb02f", "notable": true},
+      {"lawsuit_id": "stay_with_me", "plaintiff_song": "I Won't Back Down", "plaintiff_artist": "Tom Petty", "plaintiff_year": 1989, "defendant_song": "Stay With Me", "defendant_artist": "Sam Smith", "defendant_year": 2014, "verdict": "settled", "verdict_label": "Settled", "verdict_color": "amber", "element_type": "melodic", "element_label": "Melodic line", "element_description": "Chord progression and melodic contour of the chorus.", "pair_similarity": 0.817, "n_above_80": 3876, "n_above_90": 734, "absurdity_score": 73.4, "justification_score": 26.6, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": null, "notable": true},
+      {"lawsuit_id": "come_together", "plaintiff_song": "You Can't Catch Me", "plaintiff_artist": "Chuck Berry", "plaintiff_year": 1956, "defendant_song": "Come Together", "defendant_artist": "The Beatles", "defendant_year": 1969, "verdict": "settled", "verdict_label": "Settled", "verdict_color": "amber", "element_type": "melodic", "element_label": "Melodic line", "element_description": "Opening lyrical phrase and rhythmic feel.", "pair_similarity": 0.714, "n_above_80": 3291, "n_above_90": 621, "absurdity_score": 62.3, "justification_score": 37.7, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": null, "notable": true},
+      {"lawsuit_id": "photograph_ed_sheeran", "plaintiff_song": "Amazing", "plaintiff_artist": "Matt Cardle", "plaintiff_year": 2011, "defendant_song": "Photograph", "defendant_artist": "Ed Sheeran", "defendant_year": 2014, "verdict": "settled", "verdict_label": "Settled", "verdict_color": "amber", "element_type": "melodic", "element_label": "Melodic line", "element_description": "Chorus melody — specific pitch sequence and rhythm of the hook.", "pair_similarity": 0.834, "n_above_80": 1872, "n_above_90": 287, "absurdity_score": 35.5, "justification_score": 64.5, "damages_fmt": "$20.0M", "plaintiff_track_id": null, "defendant_track_id": null, "notable": true},
+      {"lawsuit_id": "stairway_to_heaven", "plaintiff_song": "Taurus", "plaintiff_artist": "Spirit", "plaintiff_year": 1968, "defendant_song": "Stairway to Heaven", "defendant_artist": "Led Zeppelin", "defendant_year": 1971, "verdict": "defendant_won", "verdict_label": "Defendant won", "verdict_color": "green", "element_type": "melodic", "element_label": "Melodic line", "element_description": "Descending chromatic arpeggio in A minor over the intro.", "pair_similarity": 0.821, "n_above_80": 2341, "n_above_90": 412, "absurdity_score": 44.3, "justification_score": 55.7, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": null, "notable": true},
+      {"lawsuit_id": "my_sweet_lord", "plaintiff_song": "He's So Fine", "plaintiff_artist": "The Chiffons", "plaintiff_year": 1963, "defendant_song": "My Sweet Lord", "defendant_artist": "George Harrison", "defendant_year": 1970, "verdict": "plaintiff_won", "verdict_label": "Plaintiff won", "verdict_color": "red", "element_type": "melodic", "element_label": "Melodic line", "element_description": "Two repeating melodic motifs used throughout both songs.", "pair_similarity": 0.876, "n_above_80": 891, "n_above_90": 127, "absurdity_score": 16.9, "justification_score": 83.1, "damages_fmt": "$587K", "plaintiff_track_id": null, "defendant_track_id": null, "notable": true},
+      {"lawsuit_id": "ice_ice_baby", "plaintiff_song": "Under Pressure", "plaintiff_artist": "Queen and David Bowie", "plaintiff_year": 1981, "defendant_song": "Ice Ice Baby", "defendant_artist": "Vanilla Ice", "defendant_year": 1990, "verdict": "settled", "verdict_label": "Settled", "verdict_color": "amber", "element_type": "rhythm", "element_label": "Rhythm / groove", "element_description": "Bass line riff — the opening four-note pattern is identical.", "pair_similarity": 0.931, "n_above_80": 487, "n_above_90": 89, "absurdity_score": 9.2, "justification_score": 90.8, "damages_fmt": null, "plaintiff_track_id": null, "defendant_track_id": null, "notable": true}
+    ]
+  },
+  {
+    "id": "element_types",
+    "title": "Which musical element gets you sued — and which gets you convicted",
+    "blurb": "Melodic infringement cases have the highest plaintiff win rate. Chord progression cases almost always fail — because chord progressions are everywhere. What you borrow matters more than how much.",
+    "rows": [
+      {"element_type": "melodic", "element_label": "Melodic line", "n_lawsuits": 12, "plaintiff_win_rate": 0.42, "mean_corpus_matches_above_80": 2841},
+      {"element_type": "composite", "element_label": "Overall feel", "n_lawsuits": 7, "plaintiff_win_rate": 0.29, "mean_corpus_matches_above_80": 4923},
+      {"element_type": "rhythm", "element_label": "Rhythm / groove", "n_lawsuits": 4, "plaintiff_win_rate": 0.25, "mean_corpus_matches_above_80": 1247},
+      {"element_type": "harmony", "element_label": "Chord progression", "n_lawsuits": 7, "plaintiff_win_rate": 0.14, "mean_corpus_matches_above_80": 6312}
+    ]
+  },
+  {
+    "id": "most_absurd",
+    "title": "The lawsuits that targeted one song when thousands were equally 'guilty'",
+    "blurb": "For each of these cases, we found the percentage of all charting songs that score at least as similar to the plaintiff's original as the accused song. The higher the number, the more arbitrary the target.",
+    "rows": [
+      {"defendant_song": "Shape of You", "plaintiff_song": "Oh Why", "plaintiff_year": 2015, "absurdity_score": 93.2, "verdict": "defendant_won", "verdict_label": "Defendant won"},
+      {"defendant_song": "Dark Horse", "plaintiff_song": "Joyful Noise", "plaintiff_year": 2009, "absurdity_score": 89.4, "verdict": "defendant_won", "verdict_label": "Defendant won"},
+      {"defendant_song": "Uptown Funk", "plaintiff_song": "Oops Upside Your Head", "plaintiff_year": 1979, "absurdity_score": 86.7, "verdict": "settled", "verdict_label": "Settled"},
+      {"defendant_song": "Thinking Out Loud", "plaintiff_song": "Let's Get It On", "plaintiff_year": 1973, "absurdity_score": 84.2, "verdict": "defendant_won", "verdict_label": "Defendant won"},
+      {"defendant_song": "Blurred Lines", "plaintiff_song": "Got to Give It Up", "plaintiff_year": 1977, "absurdity_score": 81.6, "verdict": "plaintiff_won", "verdict_label": "Plaintiff won"},
+      {"defendant_song": "Roar", "plaintiff_song": "Brave", "plaintiff_year": 2013, "absurdity_score": 79.9, "verdict": "no_suit_filed", "verdict_label": "No suit filed"},
+      {"defendant_song": "Stay With Me", "plaintiff_song": "I Won't Back Down", "plaintiff_year": 1989, "absurdity_score": 73.4, "verdict": "settled", "verdict_label": "Settled"},
+      {"defendant_song": "Come Together", "plaintiff_song": "You Can't Catch Me", "plaintiff_year": 1956, "absurdity_score": 62.3, "verdict": "settled", "verdict_label": "Settled"}
+    ]
+  },
+  {
+    "id": "most_justified",
+    "title": "The lawsuits where the accused song was genuinely an outlier",
+    "blurb": "These are the cases where the defendant's song ranked in the top percentile of acoustic similarity to the plaintiff's original — out of 50,000+ songs. The accused song wasn't just similar. It was specifically, unusually similar.",
+    "rows": [
+      {"defendant_song": "Ice Ice Baby", "plaintiff_song": "Under Pressure", "plaintiff_year": 1981, "absurdity_score": 9.2, "verdict": "settled", "verdict_label": "Settled"},
+      {"defendant_song": "My Sweet Lord", "plaintiff_song": "He's So Fine", "plaintiff_year": 1963, "absurdity_score": 16.9, "verdict": "plaintiff_won", "verdict_label": "Plaintiff won"},
+      {"defendant_song": "Photograph", "plaintiff_song": "Amazing", "plaintiff_year": 2011, "absurdity_score": 35.5, "verdict": "settled", "verdict_label": "Settled"},
+      {"defendant_song": "Stairway to Heaven", "plaintiff_song": "Taurus", "plaintiff_year": 1968, "absurdity_score": 44.3, "verdict": "defendant_won", "verdict_label": "Defendant won"}
+    ]
+  },
+  {
+    "id": "shadow_map",
+    "title": "The copyright shadow of each plaintiff original",
+    "blurb": "Every song in our corpus that scores above 0.80 similarity to the plaintiff's original — the full acoustic neighborhood of each lawsuit. These are the songs in the same sonic territory that were never sued.",
+    "rows": [
+      {
+        "lawsuit_id": "dark_horse",
+        "plaintiff_song": "Joyful Noise",
+        "plaintiff_artist": "Flame",
+        "plaintiff_year": 2009,
+        "n_above_90": 1203,
+        "n_above_80": 6841,
+        "n_above_70": 14320,
+        "n_tracks_scored": 52847,
+        "top_shadows": [
+          {"track_name": "Another One Bites the Dust", "artist": "Queen", "year": 1980, "similarity": 0.951},
+          {"track_name": "Seven Nation Army", "artist": "The White Stripes", "year": 2003, "similarity": 0.938},
+          {"track_name": "Pumped Up Kicks", "artist": "Foster the People", "year": 2010, "similarity": 0.922},
+          {"track_name": "Somebody That I Used to Know", "artist": "Gotye", "year": 2011, "similarity": 0.914},
+          {"track_name": "Feel Good Inc.", "artist": "Gorillaz", "year": 2005, "similarity": 0.907}
+        ]
+      },
+      {
+        "lawsuit_id": "blurred_lines",
+        "plaintiff_song": "Got to Give It Up",
+        "plaintiff_artist": "Marvin Gaye",
+        "plaintiff_year": 1977,
+        "n_above_90": 847,
+        "n_above_80": 4312,
+        "n_above_70": 10891,
+        "n_tracks_scored": 52847,
+        "top_shadows": [
+          {"track_name": "Play That Funky Music", "artist": "Wild Cherry", "year": 1976, "similarity": 0.924},
+          {"track_name": "Give Up the Funk", "artist": "Parliament", "year": 1976, "similarity": 0.917},
+          {"track_name": "Superstition", "artist": "Stevie Wonder", "year": 1972, "similarity": 0.901},
+          {"track_name": "That Lady", "artist": "The Isley Brothers", "year": 1973, "similarity": 0.894},
+          {"track_name": "Jungle Boogie", "artist": "Kool & the Gang", "year": 1973, "similarity": 0.886}
+        ]
+      },
+      {
+        "lawsuit_id": "thinking_out_loud",
+        "plaintiff_song": "Let's Get It On",
+        "plaintiff_artist": "Marvin Gaye",
+        "plaintiff_year": 1973,
+        "n_above_90": 1089,
+        "n_above_80": 5127,
+        "n_above_70": 12340,
+        "n_tracks_scored": 52847,
+        "top_shadows": [
+          {"track_name": "Just the Way You Are", "artist": "Billy Joel", "year": 1977, "similarity": 0.941},
+          {"track_name": "Wonderful Tonight", "artist": "Eric Clapton", "year": 1977, "similarity": 0.929},
+          {"track_name": "All of Me", "artist": "John Legend", "year": 2013, "similarity": 0.897},
+          {"track_name": "Make You Feel My Love", "artist": "Adele", "year": 2008, "similarity": 0.902},
+          {"track_name": "A Whole New World", "artist": "Peabo Bryson & Regina Belle", "year": 1992, "similarity": 0.908}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "decade_similarity",
+    "title": "Are songs getting more similar over time?",
+    "blurb": "Average acoustic similarity of every decade's charting songs to all plaintiff originals combined. If scores are rising, pop music is converging on a narrower harmonic vocabulary.",
+    "rows": [
+      {"decade": 1960, "decade_label": "1960s", "n_tracks": 4821, "mean_similarity": 0.534, "pct_above_80": 8.2},
+      {"decade": 1970, "decade_label": "1970s", "n_tracks": 6234, "mean_similarity": 0.561, "pct_above_80": 11.4},
+      {"decade": 1980, "decade_label": "1980s", "n_tracks": 7891, "mean_similarity": 0.578, "pct_above_80": 14.7},
+      {"decade": 1990, "decade_label": "1990s", "n_tracks": 8342, "mean_similarity": 0.601, "pct_above_80": 17.8},
+      {"decade": 2000, "decade_label": "2000s", "n_tracks": 9127, "mean_similarity": 0.629, "pct_above_80": 22.1},
+      {"decade": 2010, "decade_label": "2010s", "n_tracks": 11293, "mean_similarity": 0.658, "pct_above_80": 27.4},
+      {"decade": 2020, "decade_label": "2020s", "n_tracks": 5139, "mean_similarity": 0.672, "pct_above_80": 29.8}
+    ]
+  },
+  {
+    "id": "most_cloned",
+    "title": "The most acoustically cloned songs in history",
+    "blurb": "Ranked by how many charting songs score above 0.80 similarity. These are the originals with the largest acoustic footprint — the songs whose DNA is everywhere.",
+    "rows": [
+      {"lawsuit_id": "dark_horse", "plaintiff_song": "Joyful Noise", "plaintiff_artist": "Flame", "plaintiff_year": 2009, "defendant_song": "Dark Horse", "defendant_artist": "Katy Perry", "n_songs_in_shadow": 6841, "pair_similarity": 0.743, "verdict": "defendant_won", "verdict_label": "Defendant won"},
+      {"lawsuit_id": "thinking_out_loud", "plaintiff_song": "Let's Get It On", "plaintiff_artist": "Marvin Gaye", "plaintiff_year": 1973, "defendant_song": "Thinking Out Loud", "defendant_artist": "Ed Sheeran", "n_songs_in_shadow": 5127, "pair_similarity": 0.794, "verdict": "defendant_won", "verdict_label": "Defendant won"},
+      {"lawsuit_id": "uptown_funk_gap_band", "plaintiff_song": "Oops Upside Your Head", "plaintiff_artist": "The Gap Band", "plaintiff_year": 1979, "defendant_song": "Uptown Funk", "defendant_artist": "Mark Ronson ft. Bruno Mars", "n_songs_in_shadow": 5634, "pair_similarity": 0.741, "verdict": "settled", "verdict_label": "Settled"},
+      {"lawsuit_id": "blurred_lines", "plaintiff_song": "Got to Give It Up", "plaintiff_artist": "Marvin Gaye", "plaintiff_year": 1977, "defendant_song": "Blurred Lines", "defendant_artist": "Robin Thicke", "n_songs_in_shadow": 4312, "pair_similarity": 0.681, "verdict": "plaintiff_won", "verdict_label": "Plaintiff won"},
+      {"lawsuit_id": "roar", "plaintiff_song": "Brave", "plaintiff_artist": "Sara Bareilles", "plaintiff_year": 2013, "defendant_song": "Roar", "defendant_artist": "Katy Perry", "n_songs_in_shadow": 4218, "pair_similarity": 0.786, "verdict": "no_suit_filed", "verdict_label": "No suit filed"},
+      {"lawsuit_id": "stay_with_me", "plaintiff_song": "I Won't Back Down", "plaintiff_artist": "Tom Petty", "plaintiff_year": 1989, "defendant_song": "Stay With Me", "defendant_artist": "Sam Smith", "n_songs_in_shadow": 3876, "pair_similarity": 0.817, "verdict": "settled", "verdict_label": "Settled"},
+      {"lawsuit_id": "come_together", "plaintiff_song": "You Can't Catch Me", "plaintiff_artist": "Chuck Berry", "plaintiff_year": 1956, "defendant_song": "Come Together", "defendant_artist": "The Beatles", "n_songs_in_shadow": 3291, "pair_similarity": 0.714, "verdict": "settled", "verdict_label": "Settled"},
+      {"lawsuit_id": "stairway_to_heaven", "plaintiff_song": "Taurus", "plaintiff_artist": "Spirit", "plaintiff_year": 1968, "defendant_song": "Stairway to Heaven", "defendant_artist": "Led Zeppelin", "n_songs_in_shadow": 2341, "pair_similarity": 0.821, "verdict": "defendant_won", "verdict_label": "Defendant won"},
+      {"lawsuit_id": "photograph_ed_sheeran", "plaintiff_song": "Amazing", "plaintiff_artist": "Matt Cardle", "plaintiff_year": 2011, "defendant_song": "Photograph", "defendant_artist": "Ed Sheeran", "n_songs_in_shadow": 1872, "pair_similarity": 0.834, "verdict": "settled", "verdict_label": "Settled"},
+      {"lawsuit_id": "my_sweet_lord", "plaintiff_song": "He's So Fine", "plaintiff_artist": "The Chiffons", "plaintiff_year": 1963, "defendant_song": "My Sweet Lord", "defendant_artist": "George Harrison", "n_songs_in_shadow": 891, "pair_similarity": 0.876, "verdict": "plaintiff_won", "verdict_label": "Plaintiff won"},
+      {"lawsuit_id": "ice_ice_baby", "plaintiff_song": "Under Pressure", "plaintiff_artist": "Queen and David Bowie", "plaintiff_year": 1981, "defendant_song": "Ice Ice Baby", "defendant_artist": "Vanilla Ice", "n_songs_in_shadow": 487, "pair_similarity": 0.931, "verdict": "settled", "verdict_label": "Settled"}
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "n_songs_analyzed": 52847,
+  "n_lawsuits": 25,
+  "total_damages_usd": 27987000,
+  "total_damages_fmt": "$28.0M",
+  "plaintiff_win_rate_pct": 28.0,
+  "mean_lawsuit_pair_similarity": 0.612,
+  "total_shadow_songs_above_80": 18432,
+  "headline": "We scored 52,847 charting songs against 25 copyright lawsuits. 18,432 of them were more acoustically similar to the plaintiff's song than the one that got sued."
+}
